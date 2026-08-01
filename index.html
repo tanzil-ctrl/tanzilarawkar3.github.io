@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Professional AI-powered content creation for small businesses — social media posts, captions, reels scripts and promotional content.">
+<title>ContentCraft AI | Business Content Creation</title>
+<style>
+:root{--bg:#f7f8fc;--card:#fff;--text:#121827;--muted:#667085;--line:#e7e9ef;--dark:#111827;--accent:#6d5dfc;--accent2:#8b7cff}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+a{text-decoration:none;color:inherit}.container{max-width:1120px;margin:auto;padding:0 22px}
+nav{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between}
+.logo{font-size:21px;font-weight:800}.logo span{color:var(--accent)}
+.navlinks{display:flex;gap:25px;font-size:14px;color:#475467}
+.btn{display:inline-block;padding:13px 20px;border-radius:12px;background:var(--dark);color:#fff;font-weight:700;border:0;cursor:pointer}
+.btn.primary{background:var(--accent)}.btn.light{background:#fff;color:var(--dark);border:1px solid var(--line)}
+.hero{padding:92px 0 75px;background:linear-gradient(135deg,#f8f7ff,#fff)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:55px;align-items:center}
+.badge{display:inline-block;padding:7px 12px;border-radius:999px;background:#eeebff;color:#5545d7;font-weight:700;font-size:13px;margin-bottom:18px}
+h1{font-size:clamp(42px,6vw,68px);line-height:1.05;letter-spacing:-2px;margin-bottom:22px}
+h1 span{color:var(--accent)}
+.lead{font-size:18px;color:var(--muted);max-width:650px;margin-bottom:30px}
+.actions{display:flex;gap:12px;flex-wrap:wrap}
+.hero-card{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:26px;box-shadow:0 20px 55px #11182712}
+.mock{border-radius:18px;background:#111827;padding:20px;color:white}
+.mock-top{display:flex;gap:7px;margin-bottom:20px}.dot{width:9px;height:9px;border-radius:50%;background:#666}
+.mock h3{font-size:26px;margin-bottom:10px}.mock p{color:#cbd5e1;font-size:14px}.mock-box{margin-top:18px;background:#222b3a;padding:16px;border-radius:14px}
+section{padding:82px 0}.section-head{text-align:center;max-width:720px;margin:0 auto 42px}
+.eyebrow{font-size:13px;color:var(--accent);font-weight:800;text-transform:uppercase;letter-spacing:1px}
+h2{font-size:38px;line-height:1.15;margin:8px 0 13px;letter-spacing:-1px}.section-head p{color:var(--muted)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:25px}
+.icon{width:46px;height:46px;border-radius:13px;background:#eeebff;display:grid;place-items:center;font-size:22px;margin-bottom:17px}
+.card h3{margin-bottom:8px}.card p,.card li{color:var(--muted);font-size:14px}
+.card ul{padding-left:18px;margin-top:10px}
+.dark-section{background:#111827;color:#fff}.dark-section .section-head p{color:#cbd5e1}
+.samples{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.sample{background:#fff;color:var(--text);border-radius:18px;overflow:hidden}
+.sample-top{height:180px;padding:24px;display:flex;align-items:flex-end;font-size:27px;font-weight:900}
+.s1{background:linear-gradient(135deg,#ffd89b,#f8b35b)}.s2{background:linear-gradient(135deg,#c7d2fe,#818cf8)}.s3{background:linear-gradient(135deg,#bbf7d0,#34d399)}
+.sample-body{padding:21px}.sample-body p{color:var(--muted);font-size:14px}.sample-body small{display:block;margin-top:10px;color:#98a2b3}
+.pricing{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.price{position:relative}.price.featured{border:2px solid var(--accent);transform:translateY(-7px)}
+.price-tag{position:absolute;top:16px;right:16px;background:#eeebff;color:#5545d7;padding:5px 9px;border-radius:999px;font-size:11px;font-weight:800}
+.amount{font-size:36px;font-weight:900;margin:12px 0}.price ul{list-style:none;margin:18px 0}.price li{padding:7px 0;color:var(--muted);font-size:14px}.price li:before{content:"✓ ";color:#16a34a;font-weight:900}
+.process{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.step{text-align:center}.num{width:42px;height:42px;border-radius:50%;background:var(--accent);color:#fff;display:grid;place-items:center;margin:0 auto 14px;font-weight:800}
+.contact{background:linear-gradient(135deg,#eeebff,#fff);border:1px solid var(--line);border-radius:24px;padding:42px;display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
+form{display:grid;gap:12px}.input{width:100%;padding:13px 14px;border:1px solid var(--line);border-radius:11px;font:inherit;background:#fff}textarea.input{min-height:130px;resize:vertical}
+footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-size:13px}.footer{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(max-width:800px){.hero-grid,.contact{grid-template-columns:1fr}.grid3,.samples,.pricing{grid-template-columns:1fr}.process{grid-template-columns:1fr 1fr}.navlinks{display:none}.hero{padding-top:60px}.price.featured{transform:none}}
+</style>
+</head>
+<body>
+<nav><div class="container nav">
+  <a class="logo" href="#">ContentCraft<span>AI</span></a>
+  <div class="navlinks"><a href="#services">Services</a><a href="#work">Sample Work</a><a href="#pricing">Pricing</a><a href="#contact">Contact</a></div>
+  <a class="btn primary" href="#contact">Get a Free Sample</a>
+</div></nav>
+
+<header class="hero"><div class="container hero-grid">
+  <div>
+    <div class="badge">AI-powered • Human-reviewed • Business-focused</div>
+    <h1>Content that helps your business <span>get noticed.</span></h1>
+    <p class="lead">Professional social media content, captions, Reel scripts and promotional creatives for small businesses — created faster with AI and polished for your brand.</p>
+    <div class="actions"><a class="btn primary" href="#contact">Request a Free Sample</a><a class="btn light" href="#work">View Sample Work</a></div>
+  </div>
+  <div class="hero-card"><div class="mock">
+    <div class="mock-top"><i class="dot"></i><i class="dot"></i><i class="dot"></i></div>
+    <h3>More content. Less effort.</h3>
+    <p>We turn your products, services and ideas into ready-to-use marketing content.</p>
+    <div class="mock-box"><strong>What you get</strong><br><span>✓ Posts & captions<br>✓ Reel ideas & scripts<br>✓ Promotional creatives<br>✓ Monthly content planning</span></div>
+  </div></div>
+</div></header>
+
+<section id="services"><div class="container">
+  <div class="section-head"><div class="eyebrow">Services</div><h2>Everything you need to stay consistent</h2><p>Choose one service or combine them into a monthly content package.</p></div>
+  <div class="grid3">
+    <div class="card"><div class="icon">📝</div><h3>Social Media Content</h3><p>Ready-to-publish posts designed around your business goals.</p><ul><li>Posts & captions</li><li>Content ideas</li><li>Hashtag suggestions</li><li>Calls-to-action</li></ul></div>
+    <div class="card"><div class="icon">🎬</div><h3>Reel Content</h3><p>Short-form ideas and scripts that are easy to film or edit.</p><ul><li>Hooks</li><li>15–30 sec scripts</li><li>Shot ideas</li><li>CTA suggestions</li></ul></div>
+    <div class="card"><div class="icon">✨</div><h3>AI Promotional Content</h3><p>Fast creative concepts for products, offers and campaigns.</p><ul><li>Promo copy</li><li>Creative concepts</li><li>Ad copy</li><li>Product descriptions</li></ul></div>
+  </div>
+</div></section>
+
+<section id="work" class="dark-section"><div class="container">
+  <div class="section-head"><div class="eyebrow">Sample Work</div><h2>Examples of what we can create</h2><p>These are demonstration samples for a restaurant/café brand.</p></div>
+  <div class="samples">
+    <article class="sample"><div class="sample-top s1">YOUR CRAVING<br>DESERVES BETTER.</div><div class="sample-body"><h3>Food Promotion</h3><p>Fresh food, great taste and the perfect place to relax. Visit us today and enjoy your favorites.</p><small>CTA: Book your table today.</small></div></article>
+    <article class="sample"><div class="sample-top s2">WEEKEND<br>SPECIAL 🔥</div><div class="sample-body"><h3>Offer Campaign</h3><p>Make your weekend delicious with a special menu for friends and family.</p><small>CTA: Reserve your table.</small></div></article>
+    <article class="sample"><div class="sample-top s3">WHAT'S<br>YOUR PICK?</div><div class="sample-body"><h3>Engagement Post</h3><p>Pizza, burger, pasta or a cold drink? Ask customers to comment their choice.</p><small>CTA: Comment below.</small></div></article>
+  </div>
+</div></section>
+
+<section><div class="container">
+  <div class="section-head"><div class="eyebrow">How it works</div><h2>Simple process, clear delivery</h2><p>You provide the business information. We handle the content production and organization.</p></div>
+  <div class="process">
+    <div class="step"><div class="num">1</div><h3>Tell us</h3><p>Share your business, offer and target customers.</p></div>
+    <div class="step"><div class="num">2</div><h3>Plan</h3><p>We create ideas, hooks, captions and content themes.</p></div>
+    <div class="step"><div class="num">3</div><h3>Create</h3><p>Content is designed and reviewed before delivery.</p></div>
+    <div class="step"><div class="num">4</div><h3>Deliver</h3><p>You receive organized, ready-to-use files.</p></div>
+  </div>
+</div></section>
+
+<section id="pricing" style="background:#fff"><div class="container">
+  <div class="section-head"><div class="eyebrow">Pricing</div><h2>Start small, scale when you need more</h2><p>Introductory packages. Final pricing can be customized to your business and workload.</p></div>
+  <div class="pricing">
+    <div class="card price"><h3>Starter</h3><div class="amount">₹999</div><p>Good for trying the service.</p><ul><li>5 social posts</li><li>5 captions</li><li>3 Reel ideas</li><li>1 revision round</li></ul><a class="btn" href="#contact">Choose Starter</a></div>
+    <div class="card price featured"><span class="price-tag">POPULAR</span><h3>Growth</h3><div class="amount">₹2,499</div><p>For businesses that want consistency.</p><ul><li>10 social posts</li><li>10 captions</li><li>5 Reel scripts</li><li>10 content ideas</li><li>2 revision rounds</li></ul><a class="btn primary" href="#contact">Choose Growth</a></div>
+    <div class="card price"><h3>Monthly</h3><div class="amount">₹4,999</div><p>A complete monthly content system.</p><ul><li>20 social posts</li><li>20 captions</li><li>10 Reel scripts</li><li>Monthly content calendar</li><li>2 revision rounds</li></ul><a class="btn" href="#contact">Choose Monthly</a></div>
+  </div>
+</div></section>
+
+<section><div class="container">
+  <div class="contact" id="contact">
+    <div><div class="eyebrow">Let's work together</div><h2>Get a free sample for your business.</h2><p style="color:var(--muted);margin:12px 0 20px">Tell us what you sell and what kind of content you need. We'll use the information to prepare a sample concept.</p><strong>No long-term commitment required.</strong></div>
+    <form onsubmit="sendEmail(event)">
+      <input class="input" id="name" placeholder="Your name" required>
+      <input class="input" id="business" placeholder="Business name" required>
+      <input class="input" id="email" type="email" placeholder="Email address" required>
+      <textarea class="input" id="message" placeholder="Tell us about your business and what you need..." required></textarea>
+      <button class="btn primary" type="submit">Request Free Sample</button>
+      <small style="color:#98a2b3">This button opens your email app. Replace the email address in the code before publishing.</small>
+    </form>
+  </div>
+</div></section>
+
+<footer><div class="container footer"><span>© 2026 ContentCraft AI. All rights reserved.</span><span>AI-assisted content • Human-reviewed delivery</span></div></footer>
+
+<script>
+function sendEmail(e){
+ e.preventDefault();
+ const to="tanzilarawkar3@gmail.com";
+ const subject=encodeURIComponent("Free Sample Request - "+document.getElementById("business").value);
+ const body=encodeURIComponent(
+ "Name: "+document.getElementById("name").value+
+ "\nBusiness: "+document.getElementById("business").value+
+ "\nEmail: "+document.getElementById("email").value+
+ "\n\nMessage:\n"+document.getElementById("message").value
+ );
+ window.location.href="mailto:"+to+"?subject="+subject+"&body="+body;
+}
+</script>
+</body>
+</html>
